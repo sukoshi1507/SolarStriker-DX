@@ -31,12 +31,12 @@ Elle s'applique aux menus et au jeu.
 2. Appliquez **`SolarStriker-DX-5Customs.ips`** (Flips, Lunar IPS…) sur cette ROM
 3. Nommez le résultat en **`.gbc`** (émulateur en couleur).
 
-ROM obtenue : **512 Kio**, `MD5 28a9af9f43c4068bc93b5f9b139a505f`.
+ROM obtenue : **512 Kio**, `MD5 889897e9b039a51fe4a25793fe4653d1`.
 
 ## ℹ️ À savoir
 - Les textes **entre les niveaux** (« NEXT STAGE », noms des niveaux : MAD SEA, GUNCITY…) restent en anglais : ils sont lus par le moteur à des adresses fixes sans place pour une version alternative.
 - Les ambiances ne concernent que la **Game Boy Color** ; le cadre ne concerne que la **Super Game Boy**.
-- Testé sur émulateur (PyBoy : GBC et GB, parcours des menus, jeu, game over, ambiances, code secret). **Cadre Super Game Boy et vraie console non testés** : vos retours sont les bienvenus !
+- Testé sur émulateur (PyBoy : GBC et GB, parcours des menus, jeu, game over, ambiances, fin du jeu). **Cadre Super Game Boy et vraie console non testés** : vos retours sont les bienvenus !
 - Pour voir le cadre dans RetroArch : cœur **SameBoy**, modèle **« Super Game Boy »**.
 
 ## 🙏 Crédits
