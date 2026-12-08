@@ -31,7 +31,7 @@ Elle s'applique aux menus et au jeu.
 2. Appliquez **`SolarStriker-DX-5Customs.ips`** (Flips, Lunar IPS…) sur cette ROM
 3. Nommez le résultat en **`.gbc`** (émulateur en couleur).
 
-ROM obtenue : **512 Kio**, `MD5 889897e9b039a51fe4a25793fe4653d1`.
+ROM obtenue : **512 Kio**, `MD5 8f06c0297865bbbc6bdc55a2ed4d8484`.
 
 ## ℹ️ À savoir
 - Les textes **entre les niveaux** (« NEXT STAGE », noms des niveaux : MAD SEA, GUNCITY…) restent en anglais : ils sont lus par le moteur à des adresses fixes sans place pour une version alternative.
